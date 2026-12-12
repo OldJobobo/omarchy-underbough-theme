@@ -1,0 +1,65 @@
+# Underbough btop theme — Midnight Velvet (#121826), Filament Amber, C9 Ruby, Bottle-Brush Pine, Frozen Creek
+theme[main_bg]="#121826"
+theme[main_fg]="#ede5d6"
+theme[title]="#fbf8f1"
+theme[hi_fg]="#f0be59"
+theme[selected_bg]="#25314a"
+theme[selected_fg]="#fbf8f1"
+theme[inactive_fg]="#63728f"
+theme[graph_text]="#a8b3c7"
+theme[meter_bg]="#1a2235"
+theme[proc_misc]="#fad682"
+
+# Box outlines — C9 incandescent jewel tones
+theme[cpu_box]="#f0be59"
+theme[mem_box]="#56a876"
+theme[net_box]="#e6645f"
+theme[proc_box]="#6a9ce0"
+theme[div_line]="#33405c"
+
+# Temperature graph
+theme[temp_start]="#56a876"
+theme[temp_mid]="#f0be59"
+theme[temp_end]="#e6645f"
+
+# CPU graph
+theme[cpu_start]="#60b6c6"
+theme[cpu_mid]="#6a9ce0"
+theme[cpu_end]="#f0be59"
+
+# Mem/Disk meters
+theme[free_start]="#56a876"
+theme[free_mid]="#60b6c6"
+theme[free_end]="#6a9ce0"
+theme[cached_start]="#6a9ce0"
+theme[cached_mid]="#ba88da"
+theme[cached_end]="#d3a9ee"
+theme[available_start]="#f0be59"
+theme[available_mid]="#e89252"
+theme[available_end]="#e6645f"
+theme[used_start]="#56a876"
+theme[used_mid]="#7ac896"
+theme[used_end]="#fad682"
+
+# Network graphs
+theme[download_start]="#60b6c6"
+theme[download_mid]="#6a9ce0"
+theme[download_end]="#90b9f2"
+theme[upload_start]="#e89252"
+theme[upload_mid]="#f0be59"
+theme[upload_end]="#fad682"
+
+# Process graph
+theme[process_start]="#60b6c6"
+theme[process_mid]="#6a9ce0"
+theme[process_end]="#ba88da"
+
+# Graph gradient
+theme[gradient_color_0]="#121826"
+theme[gradient_color_1]="#1a2235"
+theme[gradient_color_2]="#25314a"
+theme[gradient_color_3]="#63728f"
+theme[gradient_color_4]="#60b6c6"
+theme[gradient_color_5]="#6a9ce0"
+theme[gradient_color_6]="#f0be59"
+theme[gradient_color_7]="#fad682"

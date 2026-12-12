@@ -1,0 +1,75 @@
+# Underbough — Canonical Omarchy 4.5+ Base24 Dark Palette
+# Midnight velvet (#121826), clay snow cream (#ede5d6), C9 filament amber (#f0be59),
+# toy-sled ruby, bottle-brush pine, frozen resin creek, sapphire bulb, and Shiny-Brite plum.
+
+mode = "dark"
+theme_type = "dark"
+
+# Core UI roles
+accent = "#f0be59"
+cursor = "#f5efe4"
+foreground = "#ede5d6"
+background = "#121826"
+selection_foreground = "#080b14"
+selection_background = "#f0be59"
+active_border_color = "#f0be59"
+active_tab_background = "#1a2235"
+hyprland_active_border = "rgb(f0be59) rgb(6a9ce0) 90deg"
+hyprland_inactive_border = "rgb(33405c) rgb(1a2235) 90deg"
+
+# Canonical short & long Omarchy surface / text roles (both sets required)
+bg = "#121826"
+dark_bg = "#0d121e"
+darker_bg = "#080b14"
+lighter_bg = "#1a2235"
+dark_background = "#0d121e"
+darker_background = "#080b14"
+lighter_background = "#1a2235"
+
+fg = "#ede5d6"
+dark_fg = "#a8b3c7"
+light_fg = "#f5efe4"
+bright_fg = "#fbf8f1"
+dark_foreground = "#a8b3c7"
+light_foreground = "#f5efe4"
+bright_foreground = "#fbf8f1"
+
+selection = "#25314a"
+muted = "#63728f"
+
+# Semantic Base16 accents — incandescent C9 jewel bulbs & stop-motion craft
+red = "#e6645f"
+orange = "#e89252"
+yellow = "#f0be59"
+green = "#56a876"
+cyan = "#60b6c6"
+blue = "#6a9ce0"
+magenta = "#ba88da"
+purple = "#ba88da"
+brown = "#b5825e"
+
+# Base24 bright companions (strictly brighter than normal counterparts)
+bright_red = "#f58580"
+bright_yellow = "#fad682"
+bright_green = "#7ac896"
+bright_cyan = "#86d4e0"
+bright_blue = "#90b9f2"
+bright_magenta = "#d3a9ee"
+
+# Mirrored ANSI 0–15 compatibility
+color0 = "#121826"
+color1 = "#e6645f"
+color2 = "#56a876"
+color3 = "#f0be59"
+color4 = "#6a9ce0"
+color5 = "#ba88da"
+color6 = "#60b6c6"
+color7 = "#ede5d6"
+color8 = "#63728f"
+color9 = "#f58580"
+color10 = "#7ac896"
+color11 = "#fad682"
+color12 = "#90b9f2"
+color13 = "#d3a9ee"
+color14 = "#86d4e0"
+color15 = "#fbf8f1"

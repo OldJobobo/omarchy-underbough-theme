@@ -1,0 +1,36 @@
+system: "base24"
+name: "Underbough"
+slug: "underbough"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- midnight velvet & snow-clay neutrals ---
+  base00: "#121826" # Midnight Velvet     - default background
+  base01: "#1A2235" # Bay Window Slate    - lighter background (panels, popovers)
+  base02: "#25314A" # Frosted Pane Blue   - selection background
+  base03: "#63728F" # Tinsel Mist         - comments, dividers, muted metadata
+  base04: "#A8B3C7" # Snowdrift Slate     - dark foreground (secondary labels)
+  base05: "#EDE5D6" # Clay Snow Cream     - default foreground
+  base06: "#F5EFE4" # Candle Milk         - light foreground (cursor, emphasis)
+  base07: "#FBF8F1" # North Star White    - brightest foreground
+
+  # --- incandescent C9 bulbs & stop-motion craft ---
+  base08: "#E6645F" # C9 Ruby             - red / error
+  base09: "#E89252" # Hearth Ember        - orange / warm marker
+  base0A: "#F0BE59" # Filament Amber      - yellow / warning & primary accent
+  base0B: "#56A876" # Bottle-Brush Pine   - green / success
+  base0C: "#60B6C6" # Frozen Resin Creek  - cyan / telemetry
+  base0D: "#6A9CE0" # C9 Sapphire Bulb    - blue / information
+  base0E: "#BA88DA" # Shiny-Brite Plum    - magenta / syntax
+  base0F: "#B5825E" # Balsa Toyshop Wood  - brown / earthy support
+
+  # --- base24 extension ---
+  base10: "#0D121E" # Deep Bough Navy     - darker background
+  base11: "#080B14" # Velvet Box Abyss    - darkest background
+  base12: "#F58580" # Candy-Cane Glow     - bright red
+  base13: "#FAD682" # Starlight Filament  - bright yellow
+  base14: "#7AC896" # Lit Spruce Needle   - bright green
+  base15: "#86D4E0" # Windowpane Frost    - bright cyan
+  base16: "#90B9F2" # Starlit Velvet Blue - bright blue
+  base17: "#D3A9EE" # Sugarplum Shimmer   - bright magenta
